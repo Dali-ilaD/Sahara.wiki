@@ -5,7 +5,7 @@
 ## User Authentication
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* User access to certain features are prevented unless logged-in
+* User access to certain features is prevented unless logged-in
 
 ## Product Listings
 * Logged-in users can create/edit a Product Listing
@@ -24,4 +24,6 @@
 
 ## Search
 * Users will be able to search for products by name
+
+## Production README
 
