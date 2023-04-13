@@ -8,7 +8,7 @@
 * User access to certain features is prevented unless logged-in
 
 ## Product Listings
-* Logged-in users can create/edit a Product Listing
+* Logged-in users can create/edit/delete a Product Listing
 * Users can view Product Listings
 
 ## Shopping Cart - CRUD
