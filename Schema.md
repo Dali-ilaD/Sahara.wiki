@@ -21,6 +21,7 @@
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
 | `id` | integer  | notnull, primary key |
+| `seller_id` | integer| notnull, foreignkey|
 | `name` | string  | notnull  |
 | `description`|  text |notnull  |
 | `price` | float  | notnull  |
