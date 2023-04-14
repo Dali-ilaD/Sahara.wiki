@@ -1,12 +1,12 @@
 # Schemas 
 
 ## `Users`
-|  *Column name* | *Data Type*   | *Details*  |
+|  **Column name** | *8Data Type**  | **Details**  |
 |---|---|---|
-| `id` |   |   |
-| `name` |   |   |
-| `email`|   |   |
-| `password_digest` |   |   |
-| `session_token`  |   |   |
-| `created_at`  |   |   |
-| `updated_at`  |   |   |
+| `id` | integer  | notnull  |
+| `name` | string  | notnull  |
+| `email`|  string |notnull   |
+| `password_digest` | string  | notnull  |
+| `session_token`  | string  | notnull  |
+| `created_at`  | datetime  |  notnull |
+| `updated_at`  | datetime  |  notnull |
