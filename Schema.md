@@ -26,9 +26,25 @@
 | `name` | string  | notnull  |
 | `description`|  text |notnull  |
 | `price` | float  | notnull  |
+| `created_at`  | datetime  |  notnull |
+| `updated_at`  | datetime  |  notnull |
+
 
 * `has_many reviews`
 * `belongs_to seller`
 
+## `Reviews`
+|  **Column name** | **Data Type**  | **Details**  |
+|---|---|---|
+| `id` | integer  | notnull, primary key |
+| `author_id` | string  | notnull  |
+| `product_id`|  string |notnull|
+| `review_body` | text  | notnull  |
+| `rating_score`  | float  | notnull |
+| `created_at`  | datetime  |  notnull |
+| `updated_at`  | datetime  |  notnull |
 
+
+* `belongs_to author_id`
+* `belongs_to product_id`
 
