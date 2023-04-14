@@ -22,8 +22,10 @@
 |---|---|---|
 | `id` | integer  | notnull, primary key |
 | `name` | string  | notnull  |
-| `description`|  string |notnull  |
-| `price` | integer  | notnull  |
+| `description`|  text |notnull  |
+| `price` | float  | notnull  |
+
+
 
 
 
