@@ -37,8 +37,8 @@
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
 | `id` | integer  | notnull, primary key |
-| `author_id` | string  | notnull  |
-| `product_id`|  string |notnull|
+| `author_id` | integer  | notnull  |
+| `product_id`|  integer |notnull|
 | `review_body` | text  | notnull  |
 | `rating_score`  | float  | notnull |
 | `created_at`  | datetime  |  notnull |
@@ -47,4 +47,19 @@
 
 * `belongs_to author_id`
 * `belongs_to product_id`
+
+## `Cart`
+|  **Column name** | **Data Type**  | **Details**  |
+|---|---|---|
+| `id` | integer  | notnull, primary key |
+| `user_id` | integer  | notnull, unique  |
+| `product_id`|  integer |notnull |
+| `quantitity` | integer  | notnull  |
+| `created_at`  | datetime  |  notnull |
+| `updated_at`  | datetime  |  notnull |
+
+* `belongs_to user_id`
+* `has_many product_id`
+
+
 
