@@ -16,3 +16,14 @@
 *    `session_token, unique: true`
 *    `has_many reviews`
 *    `has_one cart`
+
+## `Products`
+|  **Column name** | **Data Type**  | **Details**  |
+|---|---|---|
+| `id` | integer  | notnull, primary key |
+| `name` | string  | notnull  |
+| `description`|  string |notnull  |
+| `price` | integer  | notnull  |
+
+
+
