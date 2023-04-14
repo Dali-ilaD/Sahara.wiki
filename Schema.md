@@ -10,3 +10,9 @@
 | `session_token`  | string  | notnull, unique  |
 | `created_at`  | datetime  |  notnull |
 | `updated_at`  | datetime  |  notnull |
+
+
+*    `email, unique: true`
+*    `session_token, unique: true`
+*    `has_many reviews`
+*    `has_one cart`
