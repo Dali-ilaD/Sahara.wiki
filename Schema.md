@@ -25,7 +25,7 @@
 | `description`|  text |notnull  |
 | `price` | float  | notnull  |
 
-
+* `has_many reviews`
 
 
 
