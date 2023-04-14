@@ -15,6 +15,7 @@
 *    `email, unique: true`
 *    `session_token, unique: true`
 *    `has_many reviews`
+*    `has_many product listings`
 *    `has_one cart`
 
 ## `Products`
