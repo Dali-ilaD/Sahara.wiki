@@ -27,6 +27,7 @@
 | `price` | float  | notnull  |
 
 * `has_many reviews`
+* `belongs_to seller`
 
 
 
