@@ -40,7 +40,7 @@
 | `author_id` | integer  | notnull  |
 | `product_id`|  integer |notnull|
 | `review_body` | text  | notnull  |
-| `rating_score`  | float  | notnull |
+| `rating_score`  | integer  | notnull |
 | `created_at`  | datetime  |  notnull |
 | `updated_at`  | datetime  |  notnull |
 
@@ -48,7 +48,7 @@
 * `belongs_to author_id`
 * `belongs_to product_id`
 
-## `Cart`
+## `Cart Items`
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
 | `id` | integer  | notnull, primary key |
