@@ -1,4 +1,5 @@
 # Feature List
+Sahara is an Amazon clone. It is online market place that allows sellers to list products for buyers to view and purchase.
 
 ## Hosting
 
