@@ -16,7 +16,7 @@
 * `/product/:id`
    - `ProductShow`
        + `ReviewsIndex`
-         - 'ReviewsItems`
+         - `ReviewsItems`
          
 * `/user`
    - `Profile`
