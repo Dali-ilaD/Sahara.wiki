@@ -11,7 +11,7 @@
 
 * `/storefront`
    - `ProductIndex`
-     + `ProductItems`
+    + `ProductItems`
 * `/product/id`
    -`ProductShow`
      +`Reviews`
