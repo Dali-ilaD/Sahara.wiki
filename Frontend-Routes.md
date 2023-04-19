@@ -15,6 +15,7 @@
     
 * `/product/:id`
    - `ProductShow`
+      - `ReviewForm`
        + `ReviewsIndex`
          - `ReviewsItems`
          
