@@ -25,9 +25,9 @@
 ### `cart items`
 
 
-*    `POST /api/cart` - adds item to a cart
-*    `GET /api/cart/:id` - gets a users cart
-*    `PATCH /api/cart/:id` - updates items in a cart
-*    `DELETE /api/cart/:id` - deletes items in a cart
+*    `POST /api/cart_items` - adds item to a cart
+*    `GET /api/cart_items/:id` - gets a users cart
+*    `PATCH /api/cart_items/:id` - updates items in a cart
+*    `DELETE /api/cart_items/:id` - deletes items in a cart
 
 
