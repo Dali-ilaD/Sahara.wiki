@@ -9,9 +9,10 @@
 * `/signup`
    - `SessionForm`
 
-* `/storefront`
+* `/product/category`
    - `ProductIndex`
     + `ProductItems`
+    +
 * `/product/id`
    -`ProductShow`
      +`Reviews`
