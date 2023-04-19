@@ -12,6 +12,10 @@
 * `/storefront`
    - `ProductIndex`
      + `ProductItems`
-* `/`
+* `/user`
    - `Profile`
     + `ProductItems`
+
+* `/shoppingcart`
+   - `CartItems`
+
