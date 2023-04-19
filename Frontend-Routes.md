@@ -14,8 +14,8 @@
       + `ProductItems`
     
 * `/product/:id`
-   -`ProductShow`
-       +`Reviews`
+   - `ProductShow`
+       + `Reviews`
 * `/user`
    - `Profile`
      + `ProductItems`
