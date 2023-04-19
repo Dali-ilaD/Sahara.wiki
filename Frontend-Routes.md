@@ -11,11 +11,11 @@
 
 * `/product/category/:id`
    - `ProductIndex`
-     + `ProductItems`
+      + `ProductItems`
     
 * `/product/:id`
    -`ProductShow`
-      +`Reviews`
+       +`Reviews`
 * `/user`
    - `Profile`
      + `ProductItems`
