@@ -9,7 +9,7 @@
 * `/signup`
    - `SessionForm`
 
-* `/product/category`
+* `/product/category/:id`
    - `ProductIndex`
     + `ProductItems`
     +
