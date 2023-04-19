@@ -9,11 +9,7 @@
 
 ### `users`
 
-
 *    `POST /api/users` - creates a new user
-*    `GET /api/users/:id` - gets a user information
-*    `PATCH /api/users/:id` - updates a users information
-*    `DELETE /api/users/:id` - delete a users account
 
 ###  `products`
 
