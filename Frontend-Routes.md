@@ -19,10 +19,6 @@
        + `ReviewsIndex`
          - `ReviewsItems`
          
-* `/user`
-   - `Profile`
-     + `ProductItems`
-
 * `/shoppingcart`
    - `CartItems`
 
