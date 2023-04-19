@@ -23,7 +23,7 @@ Sahara is an Amazon clone. It is online market place that allows sellers to list
 * Users can view the average review score of a product
 * Users can mark a review as helpful 
 
-## Search 2 days
+## Search 1 days
 * Users will be able to search for products by name
 
 ## Production README 1/2 day
