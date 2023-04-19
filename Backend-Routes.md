@@ -13,11 +13,8 @@
 
 ###  `products`
 
-*    `GET /api/products/:seller_id/products` - gets all the products sold by a seller
+*    `GET /api/products/:category_id/products` - gets all the products sold in a category
 *    `GET /api/products/:id` = gets a product listing
-*    `POST /api/products` - creates a product listing
-*    `PATCH /api/products/:id` - updates a product listing
-*    `DELETE /api/products/:id` - deletes a product listing
 
 ### `reviews`
 
