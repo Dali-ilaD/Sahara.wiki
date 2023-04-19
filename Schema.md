@@ -16,7 +16,7 @@
 *    `session_token, unique: true`
 *    `has_many reviews`
 *    `has_many product listings`
-*    `has_one cart`
+*    `has_many cart_items`
 
 ## `Products`
 |  **Column name** | **Data Type**  | **Details**  |
