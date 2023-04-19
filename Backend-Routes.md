@@ -14,10 +14,10 @@
 *    `GET /api/users/:id` - gets a user information
 *    `PATCH /api/users/:id` - updates a users information
 *    `DELETE /api/users/:id` - delete a users account
-*    `GET /api/users/:seller_id/products` - gets all the products sold by a seller
 
 ###  `products`
 
+*    `GET /api/products/:seller_id/products` - gets all the products sold by a seller
 *    `GET /api/products/:id` = gets a product listing
 *    `POST /api/products` - creates a product listing
 *    `PATCH /api/products/:id` - updates a product listing
