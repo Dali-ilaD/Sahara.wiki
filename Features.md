@@ -9,7 +9,7 @@ Sahara is an Amazon clone. It is online market place that allows sellers to list
 * User access to certain features is prevented unless logged-in
 
 ## Product Listings 2 days
-* Logged-in users can create/edit/delete a Product Listing
+
 * Users can view Product Listings
 
 ## Shopping Cart - CRUD 2 days
