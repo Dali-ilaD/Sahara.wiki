@@ -1,5 +1,5 @@
 # Frontend Routes 
-
+* nav bar and cart preview included on every page
 * `/`
    - `Splash`
 
