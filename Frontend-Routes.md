@@ -11,14 +11,14 @@
 
 * `/product/category/:id`
    - `ProductIndex`
-    + `ProductItems`
-    +
-* `/product/id`
+     + `ProductItems`
+    
+* `/product/:id`
    -`ProductShow`
-     +`Reviews`
+      +`Reviews`
 * `/user`
    - `Profile`
-    + `ProductItems`
+     + `ProductItems`
 
 * `/shoppingcart`
    - `CartItems`
