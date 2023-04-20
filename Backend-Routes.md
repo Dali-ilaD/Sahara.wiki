@@ -20,7 +20,7 @@
 
 ###  `products`
 
-*    `GET /api/products/:category_id/products` - gets all the products sold in a category
+*    `GET /api/category/:category_id/products` - gets all the products sold in a category
 *    `GET /api/products/:id` - gets a product listing and its related reviews
 *    `GET /api/products/search?` search function
 
