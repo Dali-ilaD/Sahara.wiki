@@ -3,13 +3,13 @@
 ## `Users`
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
-| `id` | integer  | notnull, primary key |
-| `name` | string  | notnull  |
-| `email`|  string |notnull, unique  |
-| `password_digest` | string  | notnull  |
-| `session_token`  | string  | notnull, unique  |
-| `created_at`  | datetime  |  notnull |
-| `updated_at`  | datetime  |  notnull |
+| `id` | integer  | not null, primary key |
+| `name` | string  | not null  |
+| `email`|  string |not null, unique  |
+| `password_digest` | string  | not null  |
+| `session_token`  | string  | not null, unique  |
+| `created_at`  | datetime  |  not null |
+| `updated_at`  | datetime  |  not null |
 
 
 *    `email, unique: true`
@@ -21,13 +21,13 @@
 ## `Products`
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
-| `id` | integer  | notnull, primary key |
-| `seller_id` | integer| notnull, foreignkey|
-| `name` | string  | notnull  |
-| `description`|  text |notnull  |
-| `price` | float  | notnull  |
-| `created_at`  | datetime  |  notnull |
-| `updated_at`  | datetime  |  notnull |
+| `id` | integer  | not null, primary key |
+| `seller_id` | integer| not null, foreign key|
+| `name` | string  | not null  |
+| `description`|  text |not null  |
+| `price` | float  | not null  |
+| `created_at`  | datetime  |  not null |
+| `updated_at`  | datetime  |  not null |
 
 
 * `has_many reviews`
@@ -37,12 +37,12 @@
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
 | `id` | integer  | notnull, primary key |
-| `author_id` | integer  | notnull  |
-| `product_id`|  integer |notnull|
-| `review_body` | text  | notnull  |
-| `rating_score`  | integer  | notnull |
-| `created_at`  | datetime  |  notnull |
-| `updated_at`  | datetime  |  notnull |
+| `author_id` | integer  | not null  |
+| `product_id`|  integer |not null|
+| `review_body` | text  | not null  |
+| `rating_score`  | integer  | not null |
+| `created_at`  | datetime  |  not null |
+| `updated_at`  | datetime  |  not null |
 
 
 * `belongs_to author_id`
@@ -51,12 +51,12 @@
 ## `Cart Items`
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
-| `id` | integer  | notnull, primary key |
-| `user_id` | integer  | notnull, unique  |
-| `product_id`|  integer |notnull |
-| `quantitity` | integer  | notnull  |
-| `created_at`  | datetime  |  notnull |
-| `updated_at`  | datetime  |  notnull |
+| `id` | integer  | not null, primary key |
+| `user_id` | integer  | not null, unique  |
+| `product_id`|  integer |not null |
+| `quantitity` | integer  | not null  |
+| `created_at`  | datetime  |  not null |
+| `updated_at`  | datetime  |  not null |
 
 * `belongs_to user_id`
 * `has_many product_id`
