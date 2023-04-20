@@ -23,21 +23,21 @@
     products:{
                 1:{
                   id: 1,
-                  seller_id: 1,
+                  sellerId: 1,
                   name: 'Food Jar',
                   description: 'Keep your food fresh and clean',
                   price: 6
                 },
                 2:{
                   id: 2,
-                  seller_id: 2,
+                  sellerId: 2,
                   name: 'Car cleaner',
                   description: 'have you ride shine brighter than a diamond',
                   price: 34.99
                 },
                 3:{
                   id: 3,
-                  seller_id: 3,
+                  sellerId: 3,
                   name: 'Keyboard',
                   description: 'the clackiest and smoothest',
                   price: 499.99
@@ -46,43 +46,40 @@
     reviews:{
                 1: {
                   id: 1,
-                  author_id: 3,
-                  product_id: 3,
-                  review_body: 'When I use this Food Jar, its as if I put my food in a time machine.',
-                  rating_score: 5
+                  authorId: 3,
+                  productId: 3,
+                  reviewBody: 'When I use this Food Jar, its as if I put my food in a time machine.',
+                  ratingScore: 5
                 },
                 2: {
                   id: 2,
-                  author_id: 1,
-                  product_id: 4,
-                  review_body: 'My car shines so bright now that I don't even use my headlights at night anymore.',
-                  rating_score: 5
+                  authorId: 1,
+                  productId: 4,
+                  reviewBody: 'My car shines so bright now that I don't even use my headlights at night anymore.',
+                  ratingScore: 5
                 },
                 3: {
                   id: 3,
-                  author_id: 2,
-                  product_id: 2,
-                  review_body: 'This keyboard is so good I finally finished the novel that I started writing 20 years ago',
-                  rating_score: 4
+                  authorId: 2,
+                  productId: 2,
+                  reviewBody: 'This keyboard is so good I finally finished the novel that I started writing 20 years ago',
+                  ratingScore: 4
                 }
             },
-    cart_items:{
+    cartItems:{
                 1: {
                   id: 1,
-                  user_id: 3,
-                  product_id: 1,
+                  productId: 1,
                   quantity: 23
                 },
                 2: {
                   id: 2,
-                  user_id: 3,
-                  product_id: 2,
+                  productId: 2,
                   quantity: 34
                 }
                 3: {
                   id: 3,
-                  user_id: 3,
-                  product_id: 3,
+                  productId: 3,
                   quantity: 14
                 }
              }
