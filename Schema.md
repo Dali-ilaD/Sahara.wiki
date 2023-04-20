@@ -1,6 +1,6 @@
 # Schemas 
 
-## `Users`
+## `users`
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
 | `id` | integer  | not null, primary key |
@@ -18,7 +18,7 @@
 *    `has_many product listings`
 *    `has_many cart_items`
 
-## `Products`
+## `products`
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
 | `id` | integer  | not null, primary key |
@@ -32,13 +32,14 @@
 
 * `has_many reviews`
 * `belongs_to seller`
+* `foreign_key: :users`
 
-## `Reviews`
+## `reviews`
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
 | `id` | integer  | notnull, primary key |
-| `author_id` | integer  | not null  |
-| `product_id`|  integer |not null|
+| `author_id` | integer  | not null, foreign key |
+| `product_id`|  integer |not null, foreign key|
 | `review_body` | text  | not null  |
 | `rating_score`  | integer  | not null |
 | `created_at`  | datetime  |  not null |
@@ -46,20 +47,21 @@
 
 
 * `belongs_to author_id`
+* `foreign_key: :users`
 * `belongs_to product_id`
+* `foreign_key: :products`
 
-## `Cart Items`
+## `cart_items`
 |  **Column name** | **Data Type**  | **Details**  |
 |---|---|---|
 | `id` | integer  | not null, primary key |
-| `user_id` | integer  | not null, unique  |
-| `product_id`|  integer |not null |
+| `product_id`|  integer |not null, foreign key |
 | `quantitity` | integer  | not null  |
 | `created_at`  | datetime  |  not null |
 | `updated_at`  | datetime  |  not null |
 
-* `belongs_to user_id`
-* `has_many product_id`
+* `belongs_to product_id`
+* `foreign_key: :products`
 
 
 
