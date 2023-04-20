@@ -30,7 +30,7 @@
 *    `PATCH /api/reviews/:id` - updates a review
 *    `DELETE /api/reviews/:id` - deletes a review
 
-### `cart items`
+### `cart_items`
 
 
 *    `POST /api/cart_items` - adds item to a cart
