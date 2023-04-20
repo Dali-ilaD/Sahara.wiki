@@ -11,6 +11,13 @@
 
 *    `POST /api/users` - creates a new user
 
+### `session`
+
+*    `GET /api/session` - restore session
+*    `POST /api/session` - log in
+*    `DELETE /api/session` - log out
+
+
 ###  `products`
 
 *    `GET /api/products/:category_id/products` - gets all the products sold in a category
