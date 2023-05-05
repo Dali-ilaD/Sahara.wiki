@@ -1,6 +1,6 @@
 Welcome to the Sahara wiki!
 
-# [Live Sahara](notaurl)
+# [Sahara Live!](https://sahara-62wu.onrender.com)
 
 # Sahara Design Documents
 
